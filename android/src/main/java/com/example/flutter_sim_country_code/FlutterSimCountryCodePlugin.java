@@ -19,7 +19,7 @@ public class FlutterSimCountryCodePlugin implements FlutterPlugin, MethodCallHan
 
   private MethodChannel mChannel;
   private Context mContext;
-  
+
 
   private void initInstance(BinaryMessenger messenger, Context context) {
     mChannel = new MethodChannel(messenger, CHANNEL_NAME);
