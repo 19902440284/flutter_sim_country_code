@@ -1,18 +1,6 @@
 group 'com.example.flutter_sim_country_code'
 version '1.0-SNAPSHOT'
 
-buildscript {
-    repositories {
-        google()
-        mavenCentral()
-    }
-
-    dependencies {
-        // Keep the plugin module on the same AGP line as the example host.
-        classpath 'com.android.tools.build:gradle:8.3.0'
-    }
-}
-
 rootProject.allprojects {
     repositories {
         google()
