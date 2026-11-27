@@ -5,3 +5,6 @@
 .pub/
 
 build/
+
+# Flutter iOS ephemeral build artifacts
+example/ios/Flutter/ephemeral/

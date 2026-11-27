@@ -1,7 +1,8 @@
 #!/bin/sh
 # This is a generated file; do not edit or check into version control.
-export "FLUTTER_ROOT=/Users/frd/fvm/versions/3.24.3"
-export "FLUTTER_APPLICATION_PATH=/Users/frd/Downloads/flutter_sim_country_code-master/example"
+export "FLUTTER_ROOT=/Users/frd/fvm/versions/3.44.9"
+export "FLUTTER_APPLICATION_PATH=/Users/frd/www/git/flutter_sim_country_code/example"
+export "FLUTTER_FRAMEWORK_SWIFT_PACKAGE_PATH=/Users/frd/www/git/flutter_sim_country_code/example/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
 export "COCOAPODS_PARALLEL_CODE_SIGN=true"
 export "FLUTTER_TARGET=lib/main.dart"
 export "FLUTTER_BUILD_DIR=build"
